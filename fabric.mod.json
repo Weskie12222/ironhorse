@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "ironhorse",
+	"version": "${version}",
+	"name": "Iron Horse: Village Rail Express",
+	"description": "Coal-powered delivery trains run on steel tracks around your world. Ride along, drive, or defend them from pillager ambushes for rewards.",
+	"authors": ["You"],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.ironhorse.IronHorse"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

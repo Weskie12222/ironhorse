@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"key": {
+		"I": "minecraft:iron_ingot",
+		"F": "minecraft:furnace",
+		"M": "minecraft:minecart",
+		"C": "minecraft:chest"
+	},
+	"pattern": [
+		"III",
+		"FMC",
+		"III"
+	],
+	"result": {
+		"id": "ironhorse:train_kit",
+		"count": 1
+	}
+}
